@@ -1,0 +1,2003 @@
+{
+ "stages": [
+  {
+   "id": "ketum",
+   "judul": "Ketua Umum",
+   "sub": "Badan Pengurus Harian",
+   "jenis": "solo",
+   "persen": 100.0,
+   "prokers": [
+    {
+     "nama": "Syuro Pleno",
+     "items": [
+      {
+       "nama": "Syuro Pleno",
+       "persen": 100.0,
+       "capai": 8.0,
+       "target": 8.0
+      }
+     ],
+     "pj": [
+      "Izzat Al Haq"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Izzat Al Haq",
+    "jabatan": "Ketua Umum",
+    "prodi": "Informatika",
+    "angkatan": "2024",
+    "prokers": [
+     {
+      "nama": "Syuro Pleno",
+      "items": [
+       {
+        "nama": "Syuro Pleno",
+        "persen": 100.0,
+        "capai": 8.0,
+        "target": 8.0
+       }
+      ],
+      "pj": [
+       "Izzat Al Haq"
+      ]
+     }
+    ],
+    "gold": true
+   },
+   "staf": [],
+   "warna": "gold"
+  },
+  {
+   "id": "waketum",
+   "judul": "Wakil Ketua Umum",
+   "sub": "Badan Pengurus Harian",
+   "jenis": "solo",
+   "persen": 100.0,
+   "prokers": [
+    {
+     "nama": "Salman Award",
+     "items": [
+      {
+       "nama": "Salman Award",
+       "persen": 100.0,
+       "capai": 9.0,
+       "target": 6.0
+      }
+     ],
+     "pj": [
+      "Andrian Ammar Maulana"
+     ]
+    },
+    {
+     "nama": "Salman Sport",
+     "items": [
+      {
+       "nama": "Salman Sport",
+       "persen": 100.0,
+       "capai": 3.0,
+       "target": 3.0
+      }
+     ],
+     "pj": [
+      "Andrian Ammar Maulana"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Andrian Ammar Maulana",
+    "jabatan": "Wakil Ketua Umum",
+    "prodi": "Teknik Elektro",
+    "angkatan": "2024",
+    "prokers": [
+     {
+      "nama": "Salman Award",
+      "items": [
+       {
+        "nama": "Salman Award",
+        "persen": 100.0,
+        "capai": 9.0,
+        "target": 6.0
+       }
+      ],
+      "pj": [
+       "Andrian Ammar Maulana"
+      ]
+     },
+     {
+      "nama": "Salman Sport",
+      "items": [
+       {
+        "nama": "Salman Sport",
+        "persen": 100.0,
+        "capai": 3.0,
+        "target": 3.0
+       }
+      ],
+      "pj": [
+       "Andrian Ammar Maulana"
+      ]
+     }
+    ],
+    "gold": true
+   },
+   "staf": [],
+   "warna": "gold"
+  },
+  {
+   "id": "sekum",
+   "judul": "Sekretaris Umum",
+   "sub": "Badan Pengurus Harian",
+   "jenis": "tim",
+   "persen": 91.67,
+   "prokers": [
+    {
+     "nama": "Backup Berkas Kesekretariatan",
+     "items": [
+      {
+       "nama": "Backup Berkas Kesekertariatan",
+       "persen": 100.0,
+       "capai": 100.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Zahratul Askia"
+     ]
+    },
+    {
+     "nama": "Administrasi Rutin",
+     "items": [
+      {
+       "nama": "Administrasi Rutin",
+       "persen": 100.0,
+       "capai": 95.0,
+       "target": 80.0
+      }
+     ],
+     "pj": [
+      "Zahratul Askia"
+     ]
+    },
+    {
+     "nama": "Pendataan & Pengadaan Inventaris",
+     "items": [
+      {
+       "nama": "Pendataan dan Pengadaan Inventaris",
+       "persen": 100.0,
+       "capai": 100.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Averell Luthfan Rabbaniansyah"
+     ]
+    },
+    {
+     "nama": "Piket Kesekretariatan",
+     "items": [
+      {
+       "nama": "Piket Kesekertariatan",
+       "persen": 100.0,
+       "capai": 6.0,
+       "target": 3.0
+      }
+     ],
+     "pj": [
+      "Ramadhani Abdillah Basyir"
+     ]
+    },
+    {
+     "nama": "Sertifikat Kepengurusan",
+     "items": [
+      {
+       "nama": "Sertifikat Kepengurusan",
+       "persen": 100.0,
+       "capai": 100.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Averell Luthfan Rabbaniansyah"
+     ]
+    },
+    {
+     "nama": "Database Salman",
+     "items": [
+      {
+       "nama": "Database",
+       "persen": 50.0,
+       "capai": 50.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Ramadhani Abdillah Basyir"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Zahratul Askia",
+    "jabatan": "Sekretaris Umum",
+    "prodi": "Informatika",
+    "angkatan": "2024",
+    "prokers": [
+     {
+      "nama": "Backup Berkas Kesekretariatan",
+      "items": [
+       {
+        "nama": "Backup Berkas Kesekertariatan",
+        "persen": 100.0,
+        "capai": 100.0,
+        "target": 100.0
+       }
+      ],
+      "pj": [
+       "Zahratul Askia"
+      ]
+     },
+     {
+      "nama": "Administrasi Rutin",
+      "items": [
+       {
+        "nama": "Administrasi Rutin",
+        "persen": 100.0,
+        "capai": 95.0,
+        "target": 80.0
+       }
+      ],
+      "pj": [
+       "Zahratul Askia"
+      ]
+     }
+    ],
+    "gold": true,
+    "membawahi": [
+     "Backup Berkas Kesekretariatan",
+     "Administrasi Rutin",
+     "Pendataan & Pengadaan Inventaris",
+     "Piket Kesekretariatan",
+     "Sertifikat Kepengurusan",
+     "Database Salman"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Averell Luthfan Rabbaniansyah",
+     "jabatan": "Staff Sekretaris",
+     "prodi": "Teknik Mesin",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Pendataan & Pengadaan Inventaris",
+       "items": [
+        {
+         "nama": "Pendataan dan Pengadaan Inventaris",
+         "persen": 100.0,
+         "capai": 100.0,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Averell Luthfan Rabbaniansyah"
+       ]
+      },
+      {
+       "nama": "Sertifikat Kepengurusan",
+       "items": [
+        {
+         "nama": "Sertifikat Kepengurusan",
+         "persen": 100.0,
+         "capai": 100.0,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Averell Luthfan Rabbaniansyah"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Ramadhani Abdillah Basyir",
+     "jabatan": "Staff Sekretaris",
+     "prodi": "Teknik Industri",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Piket Kesekretariatan",
+       "items": [
+        {
+         "nama": "Piket Kesekertariatan",
+         "persen": 100.0,
+         "capai": 6.0,
+         "target": 3.0
+        }
+       ],
+       "pj": [
+        "Ramadhani Abdillah Basyir"
+       ]
+      },
+      {
+       "nama": "Database Salman",
+       "items": [
+        {
+         "nama": "Database",
+         "persen": 50.0,
+         "capai": 50.0,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Ramadhani Abdillah Basyir"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "teal"
+  },
+  {
+   "id": "bendum",
+   "judul": "Bendahara Umum",
+   "sub": "Badan Pengurus Harian",
+   "jenis": "tim",
+   "persen": 94.89,
+   "prokers": [
+    {
+     "nama": "Pembukuan Keuangan",
+     "items": [
+      {
+       "nama": "Pembukuan",
+       "persen": 90.0,
+       "capai": 90.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Kaira Meilasya Nayada"
+     ]
+    },
+    {
+     "nama": "IWP (Iuran Wajib Pengurus)",
+     "items": [
+      {
+       "nama": "Iwp",
+       "persen": 94.44,
+       "capai": 85.0,
+       "target": 90.0
+      }
+     ],
+     "pj": [
+      "Difa' Tamaya Maulidina Adz Dzikro"
+     ]
+    },
+    {
+     "nama": "ISA (Iuran Sukarela Anggota)",
+     "items": [
+      {
+       "nama": "Isa",
+       "persen": 100.0,
+       "capai": 14.0,
+       "target": 3.0
+      }
+     ],
+     "pj": [
+      "Difa' Tamaya Maulidina Adz Dzikro"
+     ]
+    },
+    {
+     "nama": "Transparansi IWP & ISA",
+     "items": [
+      {
+       "nama": "Transparansi",
+       "persen": 100.0,
+       "capai": 9.0,
+       "target": 9.0
+      }
+     ],
+     "pj": [
+      "Difa' Tamaya Maulidina Adz Dzikro"
+     ]
+    },
+    {
+     "nama": "Buku Bendahara",
+     "items": [
+      {
+       "nama": "Lembar bendahara",
+       "persen": 90.0,
+       "capai": 90.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Muhammad Fikri Adiza"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Kaira Meilasya Nayada",
+    "jabatan": "Bendahara Umum",
+    "prodi": "Teknik Komputer",
+    "angkatan": "2024",
+    "prokers": [
+     {
+      "nama": "Pembukuan Keuangan",
+      "items": [
+       {
+        "nama": "Pembukuan",
+        "persen": 90.0,
+        "capai": 90.0,
+        "target": 100.0
+       }
+      ],
+      "pj": [
+       "Kaira Meilasya Nayada"
+      ]
+     }
+    ],
+    "gold": true,
+    "membawahi": [
+     "Pembukuan Keuangan",
+     "IWP (Iuran Wajib Pengurus)",
+     "ISA (Iuran Sukarela Anggota)",
+     "Transparansi IWP & ISA",
+     "Buku Bendahara"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Difa' Tamaya Maulidina Adz Dzikro",
+     "jabatan": "Staff Bendahara",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "IWP (Iuran Wajib Pengurus)",
+       "items": [
+        {
+         "nama": "Iwp",
+         "persen": 94.44,
+         "capai": 85.0,
+         "target": 90.0
+        }
+       ],
+       "pj": [
+        "Difa' Tamaya Maulidina Adz Dzikro"
+       ]
+      },
+      {
+       "nama": "ISA (Iuran Sukarela Anggota)",
+       "items": [
+        {
+         "nama": "Isa",
+         "persen": 100.0,
+         "capai": 14.0,
+         "target": 3.0
+        }
+       ],
+       "pj": [
+        "Difa' Tamaya Maulidina Adz Dzikro"
+       ]
+      },
+      {
+       "nama": "Transparansi IWP & ISA",
+       "items": [
+        {
+         "nama": "Transparansi",
+         "persen": 100.0,
+         "capai": 9.0,
+         "target": 9.0
+        }
+       ],
+       "pj": [
+        "Difa' Tamaya Maulidina Adz Dzikro"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Muhammad Fikri Adiza",
+     "jabatan": "Staff Bendahara",
+     "prodi": "Teknik Mesin",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Buku Bendahara",
+       "items": [
+        {
+         "nama": "Lembar bendahara",
+         "persen": 90.0,
+         "capai": 90.0,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Muhammad Fikri Adiza"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "amber"
+  },
+  {
+   "id": "kaderisasi",
+   "judul": "Kaderisasi",
+   "sub": "Bidang",
+   "jenis": "tim",
+   "persen": 61.46,
+   "prokers": [
+    {
+     "nama": "Database",
+     "items": [
+      {
+       "nama": "Database",
+       "persen": 71.2,
+       "capai": 71.2,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Pandu Wira Yudha"
+     ]
+    },
+    {
+     "nama": "Amal Yaumi",
+     "items": [
+      {
+       "nama": "Amal Yaumi",
+       "persen": 23.39,
+       "capai": 3050.0,
+       "target": 13041.0
+      }
+     ],
+     "pj": [
+      "Azka Azkiya Elhaq"
+     ]
+    },
+    {
+     "nama": "KOMDIS",
+     "items": [
+      {
+       "nama": "KOMDIS",
+       "persen": 72.8,
+       "capai": 72.8,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Isnanisa Rasyidah"
+     ]
+    },
+    {
+     "nama": "Tahsin – Tahfidz",
+     "items": [
+      {
+       "nama": "Tahsin - Tahfidz",
+       "persen": 61.6,
+       "capai": 61.6,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Abisyena Janitra Mahendra Priyambudi"
+     ]
+    },
+    {
+     "nama": "Training Anggota 1",
+     "items": [
+      {
+       "nama": "TA 1",
+       "persen": 80.95,
+       "capai": 17.0,
+       "target": 21.0
+      }
+     ],
+     "pj": [
+      "Muhammad Zidane Abdurrahman",
+      "Yosi Rahmawati"
+     ]
+    },
+    {
+     "nama": "Support System + Rihlah",
+     "items": [
+      {
+       "nama": "Support System",
+       "persen": 78.95,
+       "capai": 30.0,
+       "target": 38.0
+      },
+      {
+       "nama": "Rihlah",
+       "persen": 41.3,
+       "capai": 19.0,
+       "target": 46.0
+      }
+     ],
+     "pj": [
+      "Syefen Two Daffa"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Azka Azkiya Elhaq",
+    "jabatan": "Kepala Bidang Kaderisasi",
+    "prodi": "Teknik Elektro",
+    "angkatan": "2024",
+    "prokers": [
+     {
+      "nama": "Amal Yaumi",
+      "items": [
+       {
+        "nama": "Amal Yaumi",
+        "persen": 23.39,
+        "capai": 3050.0,
+        "target": 13041.0
+       }
+      ],
+      "pj": [
+       "Azka Azkiya Elhaq"
+      ]
+     }
+    ],
+    "gold": true,
+    "membawahi": [
+     "Database",
+     "Amal Yaumi",
+     "KOMDIS",
+     "Tahsin – Tahfidz",
+     "Training Anggota 1",
+     "Support System + Rihlah"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Syefen Two Daffa",
+     "jabatan": "Staff Kaderisasi",
+     "prodi": "Teknik Geologi",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Support System + Rihlah",
+       "items": [
+        {
+         "nama": "Support System",
+         "persen": 78.95,
+         "capai": 30.0,
+         "target": 38.0
+        },
+        {
+         "nama": "Rihlah",
+         "persen": 41.3,
+         "capai": 19.0,
+         "target": 46.0
+        }
+       ],
+       "pj": [
+        "Syefen Two Daffa"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Abisyena Janitra Mahendra Priyambudi",
+     "jabatan": "Staff Kaderisasi",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Tahsin – Tahfidz",
+       "items": [
+        {
+         "nama": "Tahsin - Tahfidz",
+         "persen": 61.6,
+         "capai": 61.6,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Abisyena Janitra Mahendra Priyambudi"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Muhammad Zidane Abdurrahman",
+     "jabatan": "Staff Kaderisasi",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Training Anggota 1",
+       "items": [
+        {
+         "nama": "TA 1",
+         "persen": 80.95,
+         "capai": 17.0,
+         "target": 21.0
+        }
+       ],
+       "pj": [
+        "Muhammad Zidane Abdurrahman",
+        "Yosi Rahmawati"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Isnanisa Rasyidah",
+     "jabatan": "Staff Kaderisasi",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "KOMDIS",
+       "items": [
+        {
+         "nama": "KOMDIS",
+         "persen": 72.8,
+         "capai": 72.8,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Isnanisa Rasyidah"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Yosi Rahmawati",
+     "jabatan": "Staff Kaderisasi",
+     "prodi": "Informatika",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Training Anggota 1",
+       "items": [
+        {
+         "nama": "TA 1",
+         "persen": 80.95,
+         "capai": 17.0,
+         "target": 21.0
+        }
+       ],
+       "pj": [
+        "Muhammad Zidane Abdurrahman",
+        "Yosi Rahmawati"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Pandu Wira Yudha",
+     "jabatan": "Staff Kaderisasi",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Database",
+       "items": [
+        {
+         "nama": "Database",
+         "persen": 71.2,
+         "capai": 71.2,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Pandu Wira Yudha"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "violet"
+  },
+  {
+   "id": "syiar",
+   "judul": "Syiar",
+   "sub": "Bidang",
+   "jenis": "tim",
+   "persen": 83.43,
+   "prokers": [
+    {
+     "nama": "Ramadhan Far From Home",
+     "items": [
+      {
+       "nama": "ODOJ",
+       "persen": 100.0,
+       "capai": 1.0,
+       "target": 1.0
+      },
+      {
+       "nama": "Tadarus",
+       "persen": 100.0,
+       "capai": 1.0,
+       "target": 1.0
+      },
+      {
+       "nama": "Kajian Akhir Pekan",
+       "persen": 100.0,
+       "capai": 3.0,
+       "target": 3.0
+      },
+      {
+       "nama": "Salman Berbagi",
+       "persen": 100.0,
+       "capai": 3.0,
+       "target": 3.0
+      },
+      {
+       "nama": "Konten Religi",
+       "persen": 75.0,
+       "capai": 3.0,
+       "target": 4.0
+      },
+      {
+       "nama": "Halal bi Halal",
+       "persen": 100.0,
+       "capai": 1.0,
+       "target": 1.0
+      }
+     ],
+     "pj": [
+      "Fawwaz Agha Listyawan"
+     ]
+    },
+    {
+     "nama": "Salman Mensyiarkan",
+     "items": [
+      {
+       "nama": "Poster Online",
+       "persen": 66.67,
+       "capai": 4.0,
+       "target": 6.0
+      },
+      {
+       "nama": "Murottal",
+       "persen": 60.0,
+       "capai": 3.0,
+       "target": 5.0
+      },
+      {
+       "nama": "Reminding",
+       "persen": 100.0,
+       "capai": 2.0,
+       "target": 2.0
+      },
+      {
+       "nama": "Keychain",
+       "persen": 100.0,
+       "capai": 30.0,
+       "target": 30.0
+      }
+     ],
+     "pj": [
+      "Faried Mahfuds"
+     ]
+    },
+    {
+     "nama": "Kajian Akbar (KABAR)",
+     "items": [
+      {
+       "nama": "Kabar",
+       "persen": 100.0,
+       "capai": 132.0,
+       "target": 90.0
+      }
+     ],
+     "pj": [
+      "Fikri Nur Ramadhan"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Rinaldi Dasa Bahtiar",
+    "jabatan": "Kepala Bidang Syiar",
+    "prodi": "Informatika",
+    "angkatan": "2024",
+    "prokers": [],
+    "gold": true,
+    "membawahi": [
+     "Ramadhan Far From Home",
+     "Salman Mensyiarkan",
+     "Kajian Akbar (KABAR)"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Fikri Nur Ramadhan",
+     "jabatan": "Staff Syiar",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Kajian Akbar (KABAR)",
+       "items": [
+        {
+         "nama": "Kabar",
+         "persen": 100.0,
+         "capai": 132.0,
+         "target": 90.0
+        }
+       ],
+       "pj": [
+        "Fikri Nur Ramadhan"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Faried Mahfuds",
+     "jabatan": "Staff Syiar",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Salman Mensyiarkan",
+       "items": [
+        {
+         "nama": "Poster Online",
+         "persen": 66.67,
+         "capai": 4.0,
+         "target": 6.0
+        },
+        {
+         "nama": "Murottal",
+         "persen": 60.0,
+         "capai": 3.0,
+         "target": 5.0
+        },
+        {
+         "nama": "Reminding",
+         "persen": 100.0,
+         "capai": 2.0,
+         "target": 2.0
+        },
+        {
+         "nama": "Keychain",
+         "persen": 100.0,
+         "capai": 30.0,
+         "target": 30.0
+        }
+       ],
+       "pj": [
+        "Faried Mahfuds"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Fawwaz Agha Listyawan",
+     "jabatan": "Staff Syiar",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Ramadhan Far From Home",
+       "items": [
+        {
+         "nama": "ODOJ",
+         "persen": 100.0,
+         "capai": 1.0,
+         "target": 1.0
+        },
+        {
+         "nama": "Tadarus",
+         "persen": 100.0,
+         "capai": 1.0,
+         "target": 1.0
+        },
+        {
+         "nama": "Kajian Akhir Pekan",
+         "persen": 100.0,
+         "capai": 3.0,
+         "target": 3.0
+        },
+        {
+         "nama": "Salman Berbagi",
+         "persen": 100.0,
+         "capai": 3.0,
+         "target": 3.0
+        },
+        {
+         "nama": "Konten Religi",
+         "persen": 75.0,
+         "capai": 3.0,
+         "target": 4.0
+        },
+        {
+         "nama": "Halal bi Halal",
+         "persen": 100.0,
+         "capai": 1.0,
+         "target": 1.0
+        }
+       ],
+       "pj": [
+        "Fawwaz Agha Listyawan"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "emerald"
+  },
+  {
+   "id": "humas",
+   "judul": "Humas",
+   "sub": "Bidang",
+   "jenis": "tim",
+   "persen": 85.7,
+   "prokers": [
+    {
+     "nama": "SUBASA",
+     "items": [
+      {
+       "nama": "SUBASA",
+       "persen": 86.9,
+       "capai": 86.9,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Revalina Az-Zahra Zulfikar",
+      "Zahwa Nafiza Azzahra"
+     ]
+    },
+    {
+     "nama": "Salman Open House",
+     "items": [
+      {
+       "nama": "Salman Open House",
+       "persen": 84.5,
+       "capai": 84.5,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Rasydan Ghifari Lukito"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Riyan",
+    "jabatan": "Kepala Bidang Humas",
+    "prodi": "Teknik Elektro",
+    "angkatan": "2024",
+    "prokers": [],
+    "gold": true,
+    "membawahi": [
+     "SUBASA",
+     "Salman Open House"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Revalina Az-Zahra Zulfikar",
+     "jabatan": "Staff Humas",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "SUBASA",
+       "items": [
+        {
+         "nama": "SUBASA",
+         "persen": 86.9,
+         "capai": 86.9,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Revalina Az-Zahra Zulfikar",
+        "Zahwa Nafiza Azzahra"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Rasydan Ghifari Lukito",
+     "jabatan": "Staff Humas",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Salman Open House",
+       "items": [
+        {
+         "nama": "Salman Open House",
+         "persen": 84.5,
+         "capai": 84.5,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Rasydan Ghifari Lukito"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Zahwa Nafiza Azzahra",
+     "jabatan": "Staff Humas",
+     "prodi": "Informatika",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "SUBASA",
+       "items": [
+        {
+         "nama": "SUBASA",
+         "persen": 86.9,
+         "capai": 86.9,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Revalina Az-Zahra Zulfikar",
+        "Zahwa Nafiza Azzahra"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "sky"
+  },
+  {
+   "id": "kemuslimahan",
+   "judul": "Kemuslimahan",
+   "sub": "Bidang",
+   "jenis": "tim",
+   "persen": 87.5,
+   "prokers": [
+    {
+     "nama": "Seminar Kemuslimahan",
+     "items": [
+      {
+       "nama": "Seminar Kemuslihan",
+       "persen": 100.0,
+       "capai": 1.0,
+       "target": 1.0
+      }
+     ],
+     "pj": [
+      "Wati Rustati"
+     ]
+    },
+    {
+     "nama": "Great Muslimah Training",
+     "items": [
+      {
+       "nama": "GMT",
+       "persen": 100.0,
+       "capai": 1.0,
+       "target": 1.0
+      }
+     ],
+     "pj": []
+    },
+    {
+     "nama": "DORAEMON",
+     "items": [
+      {
+       "nama": "Doraemon",
+       "persen": 66.67,
+       "capai": 2.0,
+       "target": 3.0
+      }
+     ],
+     "pj": [
+      "Tiara Puspita Devi"
+     ]
+    },
+    {
+     "nama": "Muslimah Care",
+     "items": [
+      {
+       "nama": "Muslimah Care",
+       "persen": 83.33,
+       "capai": 20.0,
+       "target": 24.0
+      }
+     ],
+     "pj": [
+      "Adjeng Mutiara Dewi"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Adjeng Mutiara Dewi",
+    "jabatan": "Kepala Bidang Kemuslimahan",
+    "prodi": "Informatika",
+    "angkatan": "2024",
+    "prokers": [
+     {
+      "nama": "Muslimah Care",
+      "items": [
+       {
+        "nama": "Muslimah Care",
+        "persen": 83.33,
+        "capai": 20.0,
+        "target": 24.0
+       }
+      ],
+      "pj": [
+       "Adjeng Mutiara Dewi"
+      ]
+     }
+    ],
+    "gold": true,
+    "membawahi": [
+     "Seminar Kemuslimahan",
+     "Great Muslimah Training",
+     "DORAEMON",
+     "Muslimah Care"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Wati Rustati",
+     "jabatan": "Staff Kemuslimahan",
+     "prodi": "Informatika",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Seminar Kemuslimahan",
+       "items": [
+        {
+         "nama": "Seminar Kemuslihan",
+         "persen": 100.0,
+         "capai": 1.0,
+         "target": 1.0
+        }
+       ],
+       "pj": [
+        "Wati Rustati"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Tiara Puspita Devi",
+     "jabatan": "Staff Kemuslimahan",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "DORAEMON",
+       "items": [
+        {
+         "nama": "Doraemon",
+         "persen": 66.67,
+         "capai": 2.0,
+         "target": 3.0
+        }
+       ],
+       "pj": [
+        "Tiara Puspita Devi"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "rose"
+  },
+  {
+   "id": "se",
+   "judul": "Syariah Entrepreneur",
+   "sub": "Bidang",
+   "jenis": "tim",
+   "persen": 100.0,
+   "prokers": [
+    {
+     "nama": "Dagangan Salman (GANGSAL)",
+     "items": [
+      {
+       "nama": "Dagangan Salman (GANGSAL)",
+       "persen": 100.0,
+       "capai": 185.5,
+       "target": 150.0
+      }
+     ],
+     "pj": [
+      "Muhammad Dhiya Ul'haq"
+     ]
+    },
+    {
+     "nama": "Identitas Salman",
+     "items": [
+      {
+       "nama": "Identitas Salman",
+       "persen": 100.0,
+       "capai": 635000.0,
+       "target": 516000.0
+      }
+     ],
+     "pj": [
+      "Aufa Taufik Sawaludin"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Alwan Julianto",
+    "jabatan": "Kepala Bidang SE",
+    "prodi": "Teknik Elektro",
+    "angkatan": "2024",
+    "prokers": [],
+    "gold": true,
+    "membawahi": [
+     "Dagangan Salman (GANGSAL)",
+     "Identitas Salman"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Muhammad Dhiya Ul'haq",
+     "jabatan": "Staff SE",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Dagangan Salman (GANGSAL)",
+       "items": [
+        {
+         "nama": "Dagangan Salman (GANGSAL)",
+         "persen": 100.0,
+         "capai": 185.5,
+         "target": 150.0
+        }
+       ],
+       "pj": [
+        "Muhammad Dhiya Ul'haq"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Aufa Taufik Sawaludin",
+     "jabatan": "Staff SE",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Identitas Salman",
+       "items": [
+        {
+         "nama": "Identitas Salman",
+         "persen": 100.0,
+         "capai": 635000.0,
+         "target": 516000.0
+        }
+       ],
+       "pj": [
+        "Aufa Taufik Sawaludin"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "orange"
+  },
+  {
+   "id": "dkm",
+   "judul": "Dewan Kemakmuran Masjid",
+   "sub": "Biro",
+   "jenis": "tim",
+   "persen": 85.2,
+   "prokers": [
+    {
+     "nama": "Kajian Rutin",
+     "items": [
+      {
+       "nama": "Kajian Rutin",
+       "persen": 100.0,
+       "capai": 9.0,
+       "target": 5.0
+      }
+     ],
+     "pj": [
+      "Mohammad Zulfan Ramadhan"
+     ]
+    },
+    {
+     "nama": "Jumat Berkah",
+     "items": [
+      {
+       "nama": "Jumat Berkah",
+       "persen": 100.0,
+       "capai": 100.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Javier Anthonio Justiansah"
+     ]
+    },
+    {
+     "nama": "Cinta Masjid",
+     "items": [
+      {
+       "nama": "Cinta Masjid",
+       "persen": 40.8,
+       "capai": 40.8,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Mudzaky Achmad Mirza"
+     ]
+    },
+    {
+     "nama": "Inventaris Masjid",
+     "items": [
+      {
+       "nama": "Inventaris Masjid",
+       "persen": 100.0,
+       "capai": 1.0,
+       "target": 1.0
+      }
+     ],
+     "pj": [
+      "Muhammad Ryan Muchlisin"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Rifky Dwi Rahmat Prakoso",
+    "jabatan": "Kepala Biro DKM",
+    "prodi": "Informatika",
+    "angkatan": "2024",
+    "prokers": [],
+    "gold": true,
+    "membawahi": [
+     "Kajian Rutin",
+     "Jumat Berkah",
+     "Cinta Masjid",
+     "Inventaris Masjid"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Mudzaky Achmad Mirza",
+     "jabatan": "Staff DKM",
+     "prodi": "Teknik Mesin",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Cinta Masjid",
+       "items": [
+        {
+         "nama": "Cinta Masjid",
+         "persen": 40.8,
+         "capai": 40.8,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Mudzaky Achmad Mirza"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Muhammad Ryan Muchlisin",
+     "jabatan": "Staff DKM",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Inventaris Masjid",
+       "items": [
+        {
+         "nama": "Inventaris Masjid",
+         "persen": 100.0,
+         "capai": 1.0,
+         "target": 1.0
+        }
+       ],
+       "pj": [
+        "Muhammad Ryan Muchlisin"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Javier Anthonio Justiansah",
+     "jabatan": "Staff DKM",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Jumat Berkah",
+       "items": [
+        {
+         "nama": "Jumat Berkah",
+         "persen": 100.0,
+         "capai": 100.0,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Javier Anthonio Justiansah"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Mohammad Zulfan Ramadhan",
+     "jabatan": "Staff DKM",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Kajian Rutin",
+       "items": [
+        {
+         "nama": "Kajian Rutin",
+         "persen": 100.0,
+         "capai": 9.0,
+         "target": 5.0
+        }
+       ],
+       "pj": [
+        "Mohammad Zulfan Ramadhan"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "lime"
+  },
+  {
+   "id": "media",
+   "judul": "Media",
+   "sub": "Bidang",
+   "jenis": "tim",
+   "persen": 83.33,
+   "prokers": [
+    {
+     "nama": "Nurani X Sains",
+     "items": [
+      {
+       "nama": "NURANI X SAINS",
+       "persen": 100.0,
+       "capai": 36.0,
+       "target": 36.0
+      }
+     ],
+     "pj": [
+      "Labibul Falah Mahmud",
+      "Khoerul Fahmi Sulistya"
+     ]
+    },
+    {
+     "nama": "Salman TikTok",
+     "items": [
+      {
+       "nama": "Salman Tiktok",
+       "persen": 75.0,
+       "capai": 9.0,
+       "target": 12.0
+      }
+     ],
+     "pj": [
+      "Arifin Budi Kusuma"
+     ]
+    },
+    {
+     "nama": "Salman Vision X Salman Talk",
+     "items": [
+      {
+       "nama": "Salman Vision X Salman Talk",
+       "persen": 75.0,
+       "capai": 9.0,
+       "target": 12.0
+      }
+     ],
+     "pj": [
+      "Amar Yasir Wahid Suwarno"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Muhammad Qamarun Hatma",
+    "jabatan": "Kepala Bidang Media",
+    "prodi": "Teknik Elektro",
+    "angkatan": "2024",
+    "prokers": [],
+    "gold": true,
+    "membawahi": [
+     "Nurani X Sains",
+     "Salman TikTok",
+     "Salman Vision X Salman Talk"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Arifin Budi Kusuma",
+     "jabatan": "Staff Media",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Salman TikTok",
+       "items": [
+        {
+         "nama": "Salman Tiktok",
+         "persen": 75.0,
+         "capai": 9.0,
+         "target": 12.0
+        }
+       ],
+       "pj": [
+        "Arifin Budi Kusuma"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Labibul Falah Mahmud",
+     "jabatan": "Staff Media",
+     "prodi": "Teknik Mesin",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Nurani X Sains",
+       "items": [
+        {
+         "nama": "NURANI X SAINS",
+         "persen": 100.0,
+         "capai": 36.0,
+         "target": 36.0
+        }
+       ],
+       "pj": [
+        "Labibul Falah Mahmud",
+        "Khoerul Fahmi Sulistya"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Khoerul Fahmi Sulistya",
+     "jabatan": "Staff Media",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Nurani X Sains",
+       "items": [
+        {
+         "nama": "NURANI X SAINS",
+         "persen": 100.0,
+         "capai": 36.0,
+         "target": 36.0
+        }
+       ],
+       "pj": [
+        "Labibul Falah Mahmud",
+        "Khoerul Fahmi Sulistya"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Amar Yasir Wahid Suwarno",
+     "jabatan": "Staff Media",
+     "prodi": "Teknik Elektro",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Salman Vision X Salman Talk",
+       "items": [
+        {
+         "nama": "Salman Vision X Salman Talk",
+         "persen": 75.0,
+         "capai": 9.0,
+         "target": 12.0
+        }
+       ],
+       "pj": [
+        "Amar Yasir Wahid Suwarno"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "fuchsia"
+  },
+  {
+   "id": "mentoring",
+   "judul": "Mentoring",
+   "sub": "Biro",
+   "jenis": "tim",
+   "persen": 75.98,
+   "prokers": [
+    {
+     "nama": "Grand Opening Mentoring",
+     "items": [
+      {
+       "nama": "Grand Opening Mentoring",
+       "persen": 41.0,
+       "capai": 41.0,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Hafizh Abyan Hawali"
+     ]
+    },
+    {
+     "nama": "Sekolah & Forum Mentor (SERUM)",
+     "items": [
+      {
+       "nama": "Indikator 1",
+       "persen": 100.0,
+       "capai": 4.0,
+       "target": 4.0
+      },
+      {
+       "nama": "Indikator 2",
+       "persen": 73.9,
+       "capai": 73.9,
+       "target": 100.0
+      }
+     ],
+     "pj": [
+      "Fauzan Abdillah",
+      "Imtiyaza Nissa"
+     ]
+    },
+    {
+     "nama": "Mentoring Reguler",
+     "items": [
+      {
+       "nama": "Mentoring Reguler",
+       "persen": 100.0,
+       "capai": 4.0,
+       "target": 4.0
+      }
+     ],
+     "pj": [
+      "Safina Nabilatuz Zulfa",
+      "Muhammad Adhitya Restu Fadillah"
+     ]
+    }
+   ],
+   "pimpinan": {
+    "nama": "Hammed Jastiko Apuranam",
+    "jabatan": "Kepala Biro Mentoring",
+    "prodi": "Teknik Komputer",
+    "angkatan": "2024",
+    "prokers": [],
+    "gold": true,
+    "membawahi": [
+     "Grand Opening Mentoring",
+     "Sekolah & Forum Mentor (SERUM)",
+     "Mentoring Reguler"
+    ]
+   },
+   "staf": [
+    {
+     "nama": "Imtiyaza Nissa",
+     "jabatan": "Staff Mentoring",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Sekolah & Forum Mentor (SERUM)",
+       "items": [
+        {
+         "nama": "Indikator 1",
+         "persen": 100.0,
+         "capai": 4.0,
+         "target": 4.0
+        },
+        {
+         "nama": "Indikator 2",
+         "persen": 73.9,
+         "capai": 73.9,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Fauzan Abdillah",
+        "Imtiyaza Nissa"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Muhammad Adhitya Restu Fadillah",
+     "jabatan": "Staff Mentoring",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Mentoring Reguler",
+       "items": [
+        {
+         "nama": "Mentoring Reguler",
+         "persen": 100.0,
+         "capai": 4.0,
+         "target": 4.0
+        }
+       ],
+       "pj": [
+        "Safina Nabilatuz Zulfa",
+        "Muhammad Adhitya Restu Fadillah"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Fauzan Abdillah",
+     "jabatan": "Staff Mentoring",
+     "prodi": "Teknik Sipil",
+     "angkatan": "2024",
+     "prokers": [
+      {
+       "nama": "Sekolah & Forum Mentor (SERUM)",
+       "items": [
+        {
+         "nama": "Indikator 1",
+         "persen": 100.0,
+         "capai": 4.0,
+         "target": 4.0
+        },
+        {
+         "nama": "Indikator 2",
+         "persen": 73.9,
+         "capai": 73.9,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Fauzan Abdillah",
+        "Imtiyaza Nissa"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Safina Nabilatuz Zulfa",
+     "jabatan": "Staff Mentoring",
+     "prodi": "Teknik Komputer",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Mentoring Reguler",
+       "items": [
+        {
+         "nama": "Mentoring Reguler",
+         "persen": 100.0,
+         "capai": 4.0,
+         "target": 4.0
+        }
+       ],
+       "pj": [
+        "Safina Nabilatuz Zulfa",
+        "Muhammad Adhitya Restu Fadillah"
+       ]
+      }
+     ],
+     "gold": false
+    },
+    {
+     "nama": "Hafizh Abyan Hawali",
+     "jabatan": "Staff Mentoring",
+     "prodi": "Teknik Mesin",
+     "angkatan": "2025",
+     "prokers": [
+      {
+       "nama": "Grand Opening Mentoring",
+       "items": [
+        {
+         "nama": "Grand Opening Mentoring",
+         "persen": 41.0,
+         "capai": 41.0,
+         "target": 100.0
+        }
+       ],
+       "pj": [
+        "Hafizh Abyan Hawali"
+       ]
+      }
+     ],
+     "gold": false
+    }
+   ],
+   "warna": "cyan"
+  }
+ ],
+ "kabinet": {
+  "nama": "Kabinet Ar-Rumi",
+  "periode": "1447 H",
+  "indikator": [
+   {
+    "nama": "Program Kerja",
+    "desc": "Program dan target kerja terlaksana minimal 75%",
+    "bobot": 50,
+    "nilai": 49.0,
+    "komponen": [
+     {
+      "nama": "Penilaian program kerja",
+      "bobot": 50,
+      "nilai": 49.0
+     }
+    ]
+   },
+   {
+    "nama": "Manajemen Organisasi",
+    "desc": "Sistem serta fungsi manajemen organisasi terlaksana dengan baik",
+    "bobot": 25,
+    "nilai": 19.6,
+    "komponen": [
+     {
+      "nama": "TA 1",
+      "bobot": 12.5,
+      "nilai": 10.6
+     },
+     {
+      "nama": "Profesionalitas",
+      "bobot": 12.5,
+      "nilai": 9.0
+     }
+    ]
+   },
+   {
+    "nama": "Kaderisasi",
+    "desc": "Adanya kaderisasi yang berkesinambungan",
+    "bobot": 25,
+    "nilai": 7.7,
+    "komponen": [
+     {
+      "nama": "TA 2",
+      "bobot": 12.5,
+      "nilai": 4.16
+     },
+     {
+      "nama": "Komdis + Menpeng",
+      "bobot": 12.5,
+      "nilai": 3.54
+     }
+    ]
+   }
+  ],
+  "total": 76.3,
+  "kategori": "Baik"
+ }
+}

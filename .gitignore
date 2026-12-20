@@ -1,0 +1,26 @@
+# --- RAHASIA: jangan pernah di-commit ---
+src/.pin
+.pin
+*.pin
+
+# --- hasil build (dibuat ulang dengan build.py) ---
+dpo/Musyang-ArRumi.html
+dpo/foto/*
+!dpo/foto/DAFTAR-NAMA-FILE-FOTO.txt
+dpo/momen/*
+!dpo/momen/BACA-FORMAT.txt
+dpo/logo-kabinet.png
+src/shots/
+*.zip
+
+# --- sumber besar / berisi data pribadi (nomor HP pengurus, dll) ---
+src/doc.docx
+src/doc2.docx
+src/lpj/
+src/lpjtxt/
+src/data.xlsx
+
+# --- python ---
+__pycache__/
+.venv/
+*.pyc

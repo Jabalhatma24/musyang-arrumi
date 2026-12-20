@@ -1,0 +1,9 @@
+FOTO MOMEN UNTUK OUTRO "MEMORIES 1447 H"
+=======================================
+- Beri nama file dengan nomor 2 digit: 01.jpg, 02.jpg, 03.jpg ... sampai 40 (disarankan ±20 foto).
+- Format: .jpg / .jpeg / .png / .webp   (contoh: 01.jpg, 02.png, 03.jpeg)
+- Diputar berurutan sesuai nomor, lalu berulang terus sampai Spasi / Esc ditekan.
+- Nomor yang kosong otomatis dilewati.
+- Paling bagus foto LANDSCAPE (16:9). Foto portrait tetap tampil utuh dengan latar blur.
+- Ukuran ideal ±1600 px sisi panjang, < 1 MB per foto (supaya lancar).
+- Jika folder ini kosong, outro memakai foto dokumentasi dari LPJ sebagai sementara.

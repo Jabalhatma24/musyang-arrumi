@@ -1,0 +1,29 @@
+VERSI PUBLIK — CARA UNGGAH
+==========================
+Isi folder ini: index.html (trailer → countdown → "Segera bergabung ke Google Meet Musyang").
+TIDAK berisi data penilaian, nama pengurus, maupun PIN — aman untuk dibagikan.
+Countdown otomatis menuju Rabu, 23 Desember 2026 · 19.30 WIB / 20.30 WITA (mengikuti jam perangkat pengunjung).
+
+A. NETLIFY (paling mudah, gratis)
+   1. Buka https://app.netlify.com/drop
+   2. Login (bisa pakai akun Google/GitHub).
+   3. Seret (drag & drop) FOLDER "publik" ini ke halaman tersebut.
+   4. Selesai — muncul link seperti https://nama-acak.netlify.app
+      Ganti nama link: Site configuration → Change site name (mis. musyang-arrumi.netlify.app).
+
+B. VPS (nginx)
+   1. Salin index.html ke server, mis.:
+        scp index.html user@IP-VPS:/var/www/musyang/index.html
+   2. Konfigurasi nginx minimal:
+        server {
+          listen 80;
+          server_name musyang.domainkamu.com;
+          root /var/www/musyang;
+          index index.html;
+        }
+   3. sudo nginx -t && sudo systemctl reload nginx
+   4. (Disarankan) HTTPS: sudo certbot --nginx -d musyang.domainkamu.com
+
+CATATAN
+- Pengunjung perlu klik sekali di layar awal agar trailer & suara berjalan (aturan browser).
+- Ukuran file ±2,2 MB (foto trailer & font sudah tertanam), tidak butuh file lain.

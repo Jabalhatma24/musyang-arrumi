@@ -1,0 +1,48 @@
+Simpan foto di folder ini dengan nama file PERSIS seperti di bawah (format .jpg / .jpeg / .png / .webp).
+Foto yang tidak ada otomatis memakai avatar inisial.
+
+Izzat Al Haq.jpg
+Andrian Ammar Maulana.jpg
+Zahratul Askia.jpg
+Averell Luthfan Rabbaniansyah.jpg
+Ramadhani Abdillah Basyir.jpg
+Kaira Meilasya Nayada.jpg
+Difa' Tamaya Maulidina Adz Dzikro.jpg
+Muhammad Fikri Adiza.jpg
+Azka Azkiya Elhaq.jpg
+Syefen Two Daffa.jpg
+Abisyena Janitra Mahendra Priyambudi.jpg
+Muhammad Zidane Abdurrahman.jpg
+Isnanisa Rasyidah.jpg
+Yosi Rahmawati.jpg
+Pandu Wira Yudha.jpg
+Rinaldi Dasa Bahtiar.jpg
+Fikri Nur Ramadhan.jpg
+Faried Mahfuds.jpg
+Fawwaz Agha Listyawan.jpg
+Riyan.jpg
+Revalina Az-Zahra Zulfikar.jpg
+Rasydan Ghifari Lukito.jpg
+Zahwa Nafiza Azzahra.jpg
+Adjeng Mutiara Dewi.jpg
+Wati Rustati.jpg
+Tiara Puspita Devi.jpg
+Alwan Julianto.jpg
+Muhammad Dhiya Ul'haq.jpg
+Aufa Taufik Sawaludin.jpg
+Rifky Dwi Rahmat Prakoso.jpg
+Mudzaky Achmad Mirza.jpg
+Muhammad Ryan Muchlisin.jpg
+Javier Anthonio Justiansah.jpg
+Mohammad Zulfan Ramadhan.jpg
+Muhammad Qamarun Hatma.jpg
+Arifin Budi Kusuma.jpg
+Labibul Falah Mahmud.jpg
+Khoerul Fahmi Sulistya.jpg
+Amar Yasir Wahid Suwarno.jpg
+Hammed Jastiko Apuranam.jpg
+Imtiyaza Nissa.jpg
+Muhammad Adhitya Restu Fadillah.jpg
+Fauzan Abdillah.jpg
+Safina Nabilatuz Zulfa.jpg
+Hafizh Abyan Hawali.jpg

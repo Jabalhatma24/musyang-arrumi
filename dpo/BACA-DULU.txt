@@ -1,0 +1,50 @@
+PRESENTASI MUSYANG — KABINET AR-RUMI 1447 H · VERSI DPO (JANGAN DIUNGGAH KE PUBLIK)
+====================================================================================
+
+ALUR
+Layar siaga → (klik) Trailer 45 detik → Countdown → PIN → Penilaian → Penutup → Outro "Memories"
+
+1. Buka "Musyang-ArRumi.html" dengan Google Chrome / Microsoft Edge (tidak perlu internet).
+2. Tekan F untuk layar penuh, lalu KLIK layar siaga → trailer berjalan otomatis (sekaligus mengaktifkan suara).
+3. Setelah trailer, countdown berjalan menuju Rabu, 23 Desember 2026 pukul 19.30 WIB (= 20.30 WITA).
+   10 detik terakhir tampil hitungan besar, lalu muncul kunci PIN.
+   Jika file dibuka SETELAH waktu itu, countdown langsung 10 detik terakhir lalu PIN.
+   Jam laptop harus benar (zona waktu WIB/WITA bebas, dihitung otomatis).
+4. Masukkan PIN 6 digit (keyboard atau tombol di layar). 5x salah → terkunci 30 detik.
+5. Saat Musyang: share screen file ini di Google Meet.
+
+JALAN PINTAS (khusus DPO)
+- Esc saat trailer       = lewati trailer (ke countdown)
+- Ctrl + Shift + K       = langsung ke layar PIN (untuk gladi / darurat; data tetap butuh PIN)
+- Centang "Ingat sampai browser ditutup" → jika halaman ter-refresh, langsung kembali ke presentasi
+  tanpa trailer & PIN. Tutup browser untuk mengunci lagi.
+
+KONTROL PRESENTASI (setelah PIN)
+   Spasi / panah kanan / klik / clicker  = lanjut
+   Panah kiri / Backspace / klik kanan   = mundur
+   Saat drumroll berjalan, tekan Spasi   = langsung tampilkan hasil
+   M = menu urutan panggung (seret / ▲▼ / centang tampil / tombol "Buka" untuk lompat)
+   S = suara on/off   P = garis progres on/off   H = bantuan   Home = ke awal
+
+OUTRO "MEMORIES 1447 H"
+- Muncul setelah panggung Penutup: foto momen + kredit (Pembina, DPO, seluruh pengurus) berputar TERUS.
+- Tekan Spasi atau Esc untuk mengakhiri → "Jazakumullahu Khairan" → layar perlahan gelap.
+- Foto diambil dari folder "momen" (format: lihat momen/BACA-FORMAT.txt → 01.jpg, 02.jpg, …).
+  Jika folder kosong, sementara memakai foto dokumentasi dari LPJ.
+
+FOTO PENGURUS
+- Masukkan ke folder "foto" dengan nama file persis sesuai foto/DAFTAR-NAMA-FILE-FOTO.txt
+  (boleh .jpg / .jpeg / .png / .webp). Foto yang tidak ada otomatis memakai avatar inisial.
+- Foto sebaiknya persegi / wajah di tengah (akan dipotong bulat).
+
+LOGO KABINET
+- Simpan logo kabinet sebagai "logo-kabinet.png" di folder yang sama dengan file HTML.
+
+KEAMANAN
+- Data penilaian dienkripsi AES-256 dengan PIN. Meski begitu, file ini HANYA untuk laptop DPO —
+  JANGAN diunggah ke internet. Untuk link publik gunakan folder "publik".
+
+CATATAN
+- File HTML, folder "foto", folder "momen", dan logo-kabinet.png harus tetap satu folder.
+- Urutan panggung tersimpan di browser laptop yang dipakai. Atur di laptop presentasi.
+- Uji sekali di laptop & proyektor sebelum hari H (rasio 16:9 paling pas).
